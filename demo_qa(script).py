@@ -10,7 +10,7 @@ from faker import Faker
 fake = Faker()
 
 driver = webdriver.Chrome()
-driver.get("https://demoqa.com/automation-practice-form")
+driver.get("https://dev.jobbicus.com/login")
 
 driver.maximize_window()
 wait = WebDriverWait(driver,3)

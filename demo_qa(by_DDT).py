@@ -11,7 +11,7 @@ driver = webdriver.Chrome()
 driver.maximize_window()
 wait = WebDriverWait(driver,3)
 
-path = "C:/Users\ACER\Desktop\intern\intern_xml.xlsx"
+path = "C:/Users\ACER\Desktop\QA\ecommerce-QA\intern_xml.xlsx"
 
 rows = utilities.get_row_count(path,'Sheet1')
 action = ActionChains(driver)
